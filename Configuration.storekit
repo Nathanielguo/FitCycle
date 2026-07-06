@@ -1,0 +1,103 @@
+{
+  "identifier" : "FitCycleTips",
+  "nonRenewableSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "6.00",
+      "familySharable" : false,
+      "internalID" : "1001",
+      "localizations" : [
+        {
+          "description" : "支持 FitCycle 开发者，感谢你的减脂之旅",
+          "displayName" : "小费 ¥6",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "Support the FitCycle developer",
+          "displayName" : "Small Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "tip_small",
+      "referenceName" : "小费 ¥6",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "18.00",
+      "familySharable" : false,
+      "internalID" : "1002",
+      "localizations" : [
+        {
+          "description" : "支持 FitCycle 开发者，感谢你的减脂之旅",
+          "displayName" : "小费 ¥18",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "Support the FitCycle developer",
+          "displayName" : "Medium Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "tip_medium",
+      "referenceName" : "小费 ¥18",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "30.00",
+      "familySharable" : false,
+      "internalID" : "1003",
+      "localizations" : [
+        {
+          "description" : "支持 FitCycle 开发者，感谢你的减脂之旅",
+          "displayName" : "小费 ¥30",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "Support the FitCycle developer",
+          "displayName" : "Large Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "tip_large",
+      "referenceName" : "小费 ¥30",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "98.00",
+      "familySharable" : false,
+      "internalID" : "1004",
+      "localizations" : [
+        {
+          "description" : "支持 FitCycle 开发者，感谢你的减脂之旅",
+          "displayName" : "小费 ¥98",
+          "locale" : "zh_CN"
+        },
+        {
+          "description" : "Support the FitCycle developer",
+          "displayName" : "Generous Tip",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "tip_generous",
+      "referenceName" : "小费 ¥98",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "askToBuyEnabled" : false,
+    "currencyCode" : "CNY",
+    "locale" : "zh_CN",
+    "storefront" : "CHN",
+    "timeRate" : 1
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}

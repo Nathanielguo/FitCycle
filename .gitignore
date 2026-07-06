@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Build output
+build/
+DerivedData/
+.swiftpm/
+
+# Local environment and signing material
+.env
+.env.*
+*.p12
+*.mobileprovision
+
+# Local agent/collaboration notes
+AGENTS.md
+MEMORY.md
+CLAUDE.md
+AppStore_Checklist.md
+.claude/

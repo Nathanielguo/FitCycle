@@ -1,0 +1,658 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E0FB45F6CB34BF9897B0E2A /* FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F068626CB64B36A3F1130D /* FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift */; };
+		27080C91801043359E81F7FC /* FitCycleWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A367870514A0470694BAF27A /* FitCycleWidget.swift */; };
+		5C9F0A3E2E8B4B1E8C7A7C01 /* WidgetLocalizationExtractionReferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9F0A3D2E8B4B1E8C7A7C01 /* WidgetLocalizationExtractionReferences.swift */; };
+		650E8F2788FD444B81DF49A6 /* FitCycle/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9BD10E31B1724E89A62C6B5D /* FitCycle/Assets.xcassets */; };
+		6A9ABEF3F5394C37BCD3D08E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 97CB2C51892F42619AFC3924 /* Localizable.xcstrings */; };
+		8E45B2BC8DE24C83A183F927 /* FitCycleQuickLogControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C457EC1D394B75BB59F31E /* FitCycleQuickLogControl.swift */; };
+		FE475DCF73704A3D87E94DD1 /* FitCycleWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B5C7EC1F6E9E4C9B9CEFE7BD /* FitCycleWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		412355CB3A204BD7BF69B2D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1F748BB2FDBB88200996562 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 043FDDCDC0134B54B23F0230;
+			remoteInfo = FitCycleWidget;
+		};
+		B2B748E12FDBB88200996562 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1F748BB2FDBB88200996562 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1F748C22FDBB88200996562;
+			remoteInfo = FitCycle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D87AAF163D324D27B9D1E8CB /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FE475DCF73704A3D87E94DD1 /* FitCycleWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		74140B2634CF4BCB80CA2D73 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5C9F0A3D2E8B4B1E8C7A7C01 /* WidgetLocalizationExtractionReferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetLocalizationExtractionReferences.swift; sourceTree = "<group>"; };
+		84F068626CB64B36A3F1130D /* FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift; sourceTree = "<group>"; };
+		97CB2C51892F42619AFC3924 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		9BD10E31B1724E89A62C6B5D /* FitCycle/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = FitCycle/Assets.xcassets; sourceTree = "<group>"; };
+		A367870514A0470694BAF27A /* FitCycleWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitCycleWidget.swift; sourceTree = "<group>"; };
+		A7C457EC1D394B75BB59F31E /* FitCycleQuickLogControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitCycleQuickLogControl.swift; sourceTree = "<group>"; };
+		B2B748C32FDBB88200996562 /* FitCycleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitCycleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5C7EC1F6E9E4C9B9CEFE7BD /* FitCycleWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FitCycleWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F18C0F6C2FDC3B020011B04A /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		F1F748C32FDBB88200996562 /* FitCycle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitCycle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F72F8CD925834E7C9C04182C /* FitCycleWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FitCycleWidget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B2B748C52FDBB88200996562 /* FitCycleTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitCycleTests;
+			sourceTree = "<group>";
+		};
+		F1F748C52FDBB88200996562 /* FitCycle */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitCycle;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		77BA71E389154E37BCCC17C2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2B748C02FDBB88200996562 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1F748C02FDBB88200996562 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5C2671F4D5454EA2BF82651B /* FitCycleWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A367870514A0470694BAF27A /* FitCycleWidget.swift */,
+				A7C457EC1D394B75BB59F31E /* FitCycleQuickLogControl.swift */,
+				5C9F0A3D2E8B4B1E8C7A7C01 /* WidgetLocalizationExtractionReferences.swift */,
+				97CB2C51892F42619AFC3924 /* Localizable.xcstrings */,
+				74140B2634CF4BCB80CA2D73 /* Info.plist */,
+				F72F8CD925834E7C9C04182C /* FitCycleWidget.entitlements */,
+			);
+			path = FitCycleWidget;
+			sourceTree = "<group>";
+		};
+		F12CA53D2FE255BC00E5149D /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				84F068626CB64B36A3F1130D /* FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift */,
+				9BD10E31B1724E89A62C6B5D /* FitCycle/Assets.xcassets */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		F1F748BA2FDBB88200996562 = {
+			isa = PBXGroup;
+			children = (
+				F18C0F6C2FDC3B020011B04A /* Configuration.storekit */,
+				F1F748C52FDBB88200996562 /* FitCycle */,
+				5C2671F4D5454EA2BF82651B /* FitCycleWidget */,
+				B2B748C52FDBB88200996562 /* FitCycleTests */,
+				F1F748C42FDBB88200996562 /* Products */,
+				F12CA53D2FE255BC00E5149D /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		F1F748C42FDBB88200996562 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F1F748C32FDBB88200996562 /* FitCycle.app */,
+				B5C7EC1F6E9E4C9B9CEFE7BD /* FitCycleWidget.appex */,
+				B2B748C32FDBB88200996562 /* FitCycleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		043FDDCDC0134B54B23F0230 /* FitCycleWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B06FA83927F4525866E9040 /* Build configuration list for PBXNativeTarget "FitCycleWidget" */;
+			buildPhases = (
+				4CD62C2C6B9E40EDA348FD46 /* Sources */,
+				77BA71E389154E37BCCC17C2 /* Frameworks */,
+				604282C6FB06448480C35006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitCycleWidget;
+			packageProductDependencies = (
+			);
+			productName = FitCycleWidget;
+			productReference = B5C7EC1F6E9E4C9B9CEFE7BD /* FitCycleWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B2B748C22FDBB88200996562 /* FitCycleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2B748D02FDBB88200996562 /* Build configuration list for PBXNativeTarget "FitCycleTests" */;
+			buildPhases = (
+				B2B748BF2FDBB88200996562 /* Sources */,
+				B2B748C02FDBB88200996562 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2B748E02FDBB88200996562 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B2B748C52FDBB88200996562 /* FitCycleTests */,
+			);
+			name = FitCycleTests;
+			packageProductDependencies = (
+			);
+			productName = FitCycleTests;
+			productReference = B2B748C32FDBB88200996562 /* FitCycleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F1F748C22FDBB88200996562 /* FitCycle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1F748D02FDBB88200996562 /* Build configuration list for PBXNativeTarget "FitCycle" */;
+			buildPhases = (
+				F1F748BF2FDBB88200996562 /* Sources */,
+				F1F748C02FDBB88200996562 /* Frameworks */,
+				F1F748C12FDBB88200996562 /* Resources */,
+				D87AAF163D324D27B9D1E8CB /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0272097A71E8444287D5C66D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F1F748C52FDBB88200996562 /* FitCycle */,
+			);
+			name = FitCycle;
+			packageProductDependencies = (
+			);
+			productName = FitCycle;
+			productReference = F1F748C32FDBB88200996562 /* FitCycle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F1F748BB2FDBB88200996562 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					043FDDCDC0134B54B23F0230 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					B2B748C22FDBB88200996562 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = F1F748C22FDBB88200996562;
+					};
+					F1F748C22FDBB88200996562 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = F1F748BE2FDBB88200996562 /* Build configuration list for PBXProject "FitCycle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F1F748BA2FDBB88200996562;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F1F748C42FDBB88200996562 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F1F748C22FDBB88200996562 /* FitCycle */,
+				043FDDCDC0134B54B23F0230 /* FitCycleWidget */,
+				B2B748C22FDBB88200996562 /* FitCycleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		604282C6FB06448480C35006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				650E8F2788FD444B81DF49A6 /* FitCycle/Assets.xcassets in Resources */,
+				6A9ABEF3F5394C37BCD3D08E /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1F748C12FDBB88200996562 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CD62C2C6B9E40EDA348FD46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27080C91801043359E81F7FC /* FitCycleWidget.swift in Sources */,
+				8E45B2BC8DE24C83A183F927 /* FitCycleQuickLogControl.swift in Sources */,
+				5C9F0A3E2E8B4B1E8C7A7C01 /* WidgetLocalizationExtractionReferences.swift in Sources */,
+				0E0FB45F6CB34BF9897B0E2A /* FitCycle/WidgetSharing/FitCycleWidgetSnapshotStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2B748BF2FDBB88200996562 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1F748BF2FDBB88200996562 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0272097A71E8444287D5C66D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 043FDDCDC0134B54B23F0230 /* FitCycleWidget */;
+			targetProxy = 412355CB3A204BD7BF69B2D4 /* PBXContainerItemProxy */;
+		};
+		B2B748E02FDBB88200996562 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F1F748C22FDBB88200996562 /* FitCycle */;
+			targetProxy = B2B748E12FDBB88200996562 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		62A3E1A560004299A3670395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FitCycleWidget/FitCycleWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 68D7EM232X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitCycleWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanielguo.fitcycle.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9ED11FDBB73A4BE0952C3902 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = FitCycleWidget/FitCycleWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 68D7EM232X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitCycleWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanielguo.fitcycle.app.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B2B748D12FDBB88200996562 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = NathanielGuo.FitCycleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitCycle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitCycle";
+			};
+			name = Debug;
+		};
+		B2B748D22FDBB88200996562 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = NathanielGuo.FitCycleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGET_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitCycle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitCycle";
+			};
+			name = Release;
+		};
+		F1F748CE2FDBB88200996562 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F1F748CF2FDBB88200996562 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1F748D12FDBB88200996562 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FitCycle;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitCycle/FitCycle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 68D7EM232X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitCycle 需要读取您的健康数据以提供更准确的热量预算和趋势分析。";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "FitCycle 会将您记录的体重和饮食热量同步到健康 App。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanielguo.fitcycle.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1F748D22FDBB88200996562 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = FitCycle;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitCycle/FitCycle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 68D7EM232X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitCycle 需要读取您的健康数据以提供更准确的热量预算和趋势分析。";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "FitCycle 会将您记录的体重和饮食热量同步到健康 App。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nathanielguo.fitcycle.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9B06FA83927F4525866E9040 /* Build configuration list for PBXNativeTarget "FitCycleWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62A3E1A560004299A3670395 /* Debug */,
+				9ED11FDBB73A4BE0952C3902 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2B748D02FDBB88200996562 /* Build configuration list for PBXNativeTarget "FitCycleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2B748D12FDBB88200996562 /* Debug */,
+				B2B748D22FDBB88200996562 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1F748BE2FDBB88200996562 /* Build configuration list for PBXProject "FitCycle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1F748CE2FDBB88200996562 /* Debug */,
+				F1F748CF2FDBB88200996562 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1F748D02FDBB88200996562 /* Build configuration list for PBXNativeTarget "FitCycle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1F748D12FDBB88200996562 /* Debug */,
+				F1F748D22FDBB88200996562 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F1F748BB2FDBB88200996562 /* Project object */;
+}

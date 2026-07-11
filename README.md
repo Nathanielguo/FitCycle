@@ -25,6 +25,9 @@ FitCycle is a privacy-first iOS app for structured fat-loss cycles. It helps a u
 
 The product intentionally avoids accounts, ads, subscriptions, backend services, and paywalled tracking. All user data stays local.
 
+> [!NOTE]
+> **Product stance:** HealthKit and Apple Watch are optional automation layers. Core tracking remains available through manual records and profile-based estimates, while personal data stays on device.
+
 ## Table Of Contents
 
 - [Screenshots](#screenshots)

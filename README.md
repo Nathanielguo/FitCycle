@@ -1,60 +1,43 @@
-# FitCycle
+<p align="center"><img src="FitCycle/Assets.xcassets/FitCycle.appiconset/1024.png" width="96" alt="FitCycle app icon"></p>
+
+<h1 align="center">FitCycle</h1>
+
+<p align="center"><strong>A clear goal. A steady rhythm.</strong></p>
+<p align="center">Cycle-based nutrition, activity and weight tracking. Built for iOS.</p>
 
 <p align="center">
-  <strong>Cycle-based fat-loss tracking for iOS, built with Apple-native technologies and local-first privacy.</strong>
+  <img src="https://img.shields.io/badge/iOS-26.0%2B-202B3A?style=flat-square" alt="iOS: 26.0+">
+  <img src="https://img.shields.io/badge/UI-SwiftUI-087EA4?style=flat-square" alt="UI: SwiftUI">
+  <img src="https://img.shields.io/badge/IPA-unsigned-A66321?style=flat-square" alt="IPA: unsigned">
+  <img src="https://img.shields.io/badge/license-MIT-52616B?style=flat-square" alt="license: MIT">
 </p>
 
 <p align="center">
-  <a href="README.md"><strong>English</strong></a>
-  ·
-  <a href="README.zh-CN.md">简体中文</a>
+  <a href="#preview">Preview</a> · <a href="#features">Features</a> · <a href="#download">Download</a> · <a href="#development">Development</a> · <a href="#privacy">Privacy</a> · <a href="https://github.com/Nathanielguo/FitCycle/issues">Report an issue</a>
 </p>
 
-<p align="center">
-  <img alt="iOS 26.0+" src="https://img.shields.io/badge/iOS-26.0%2B-111111?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-5-FA7343?style=for-the-badge&logo=swift&logoColor=white">
-  <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-native-0A84FF?style=for-the-badge&logo=swift&logoColor=white">
-  <img alt="SwiftData" src="https://img.shields.io/badge/SwiftData-local-5E5CE6?style=for-the-badge&logo=icloud&logoColor=white">
-  <img alt="HealthKit" src="https://img.shields.io/badge/HealthKit-optional-34C759?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="WidgetKit" src="https://img.shields.io/badge/WidgetKit-small%20%2B%20medium-007AFF?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="No third-party dependencies" src="https://img.shields.io/badge/dependencies-system%20only-111827?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey?style=for-the-badge">
-</p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-FitCycle is a privacy-first iOS app for structured fat-loss cycles. It helps a user set a time-boxed goal, log meals, water, exercise, and weight, read HealthKit data when available, and understand daily progress through Apple-native dashboards, milestones, reminders, and widgets.
+FitCycle brings a time-boxed goal, daily meals, water, activity and weight into one local-first iOS app. Use Apple Health for optional automation, or keep a complete manual log. No account, ads or subscription are required.
 
-The product intentionally avoids accounts, ads, subscriptions, backend services, and paywalled tracking. All user data stays local.
-
-## Table Of Contents
-
-- [Screenshots](#screenshots)
-- [Highlights](#highlights)
-- [Feature Matrix](#feature-matrix)
-- [Architecture](#architecture)
-- [Tech Stack](#tech-stack)
-- [Data Model](#data-model)
-- [HealthKit](#healthkit)
-- [Widgets](#widgets)
-- [Food And Exercise Library](#food-and-exercise-library)
-- [Build And Run](#build-and-run)
-- [Quality Gates](#quality-gates)
-- [Screenshot Fixture](#screenshot-fixture)
-- [Privacy And Safety](#privacy-and-safety)
-- [Repository Status](#repository-status)
-- [License](#license)
+<a id="preview"></a>
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/fitcycle-today.png" width="220" alt="FitCycle Today screen">
-  <img src="docs/screenshots/fitcycle-log.png" width="220" alt="FitCycle Log screen">
-  <img src="docs/screenshots/fitcycle-trends.png" width="220" alt="FitCycle Trends screen">
-  <img src="docs/screenshots/fitcycle-profile.png" width="220" alt="FitCycle Profile screen">
+  <img src="docs/screenshots/fitcycle-today.png" width="190" alt="FitCycle Today screen">
+  <img src="docs/screenshots/fitcycle-log.png" width="190" alt="FitCycle Log screen">
+  <img src="docs/screenshots/fitcycle-trends.png" width="190" alt="FitCycle Trends screen">
+  <img src="docs/screenshots/fitcycle-profile.png" width="190" alt="FitCycle Profile screen">
 </p>
 
 <p align="center">
   <sub>Today dashboard · Daily log · Trend dashboards · Profile and achievements</sub>
 </p>
+
+<p align="center"><sub>Simulator captures with demo data; these are not personal health records.</sub></p>
+
+<a id="features"></a>
 
 ## Highlights
 
@@ -81,6 +64,86 @@ The product intentionally avoids accounts, ads, subscriptions, backend services,
 | Notifications | Local meal, water, daily review, intermittent fasting, cheat day, and extended-fast safety reminders |
 | Widgets | Small and medium iOS widgets with daily status, deficit, water, cycle, and weight signals |
 | Localization | Simplified Chinese and English via String Catalog |
+
+<a id="download"></a>
+
+## Download & install
+
+**[Download IPA](https://github.com/Nathanielguo/FitCycle/releases/download/ipa-20261201-v1.8-build1/FitCycle-1.8-build1-unsigned.ipa)** · [Release notes & checksums](https://github.com/Nathanielguo/FitCycle/releases/tag/ipa-20261201-v1.8-build1) · [All releases](https://github.com/Nathanielguo/FitCycle/releases)
+
+| Version | Minimum OS | Distribution |
+| --- | --- | --- |
+| 1.8 · Build 1 | iOS 26.0+ | Unsigned prerelease |
+
+1. Download the IPA and `SHA256SUMS.txt` from the same release. Verify the file with `shasum -a 256 -c SHA256SUMS.txt` in your download directory.
+2. Sign it with your own valid certificate and provisioning profile, then install it through your signing workflow.
+3. Preserve the capabilities declared by the project. App extensions must be signed as well.
+
+The IPA cannot be installed directly. Signing capability and validity depend on your Apple developer team. Updating an existing installation requires a compatible signing identity to preserve its data.
+
+The 2026-12-01 package passed an iPhoneOS Release build, package checks and a download SHA-256 check. Device installation and a complete hardware test were not performed for this package.
+
+`signing-entitlements.zip` is included in the release as a reference for the required capabilities. HealthKit and App Groups must also be supported by your provisioning profile.
+
+This package matches the GitHub source commit listed in its release; it does not include unpublished local changes. Sign both the app and `FitCycleWidget`, with compatible HealthKit and App Groups capabilities.
+
+<a id="privacy"></a>
+
+## Privacy And Safety
+
+- No backend.
+- No account system.
+- No ads.
+- No analytics pipeline.
+- No third-party SDKs.
+- HealthKit permission is optional.
+- Local notifications are scheduled on device.
+- Tip Jar purchases do not unlock additional functionality.
+
+FitCycle is a personal tracking tool, not a medical device. Calorie burn, fasting guidance, nutrition values, weight trends, and HealthKit-derived summaries are estimates for self-management. Users should consult qualified professionals for medical, eating-disorder, pregnancy, chronic-disease, or high-risk weight-loss guidance.
+
+The app has no project-operated backend. Data written to Apple Health and purchases made with StoreKit are also subject to Apple services and your device/account settings. Local data can be lost when the app is removed.
+
+<a id="development"></a>
+
+## Build And Run
+
+### Requirements
+
+- Xcode with iOS 26 SDK
+- iOS 26 simulator or device
+- Apple Developer signing for HealthKit, App Groups, and Widget extension capabilities
+
+### Open In Xcode
+
+```sh
+git clone https://github.com/Nathanielguo/FitCycle.git
+cd FitCycle
+open FitCycle.xcodeproj
+```
+
+### Build
+
+```sh
+xcodebuild build \
+  -project FitCycle.xcodeproj \
+  -scheme FitCycle \
+  -destination 'generic/platform=iOS Simulator'
+```
+
+### Test
+
+```sh
+xcodebuild test \
+  -project FitCycle.xcodeproj \
+  -scheme FitCycle \
+  -destination 'platform=iOS Simulator,id=SIMULATOR_UDID'
+```
+
+Use `xcrun simctl list devices available` to find a simulator ID and replace `SIMULATOR_UDID` before running tests. The 2026-12-01 package verification did not rerun the complete test suite.
+
+<details>
+<summary><strong>Architecture, models & bundled data</strong></summary>
 
 ## Architecture
 
@@ -170,37 +233,10 @@ FitCycle ships a WidgetKit extension with small and medium widget layouts. Widge
 
 Nutrition values are practical estimates for consistent self-tracking. They are not medical-grade dietetics data.
 
-## Build And Run
+</details>
 
-### Requirements
-
-- Xcode with iOS 26 SDK
-- iOS 26 simulator or device
-- Apple Developer signing for HealthKit, App Groups, and Widget extension capabilities
-
-### Open In Xcode
-
-```sh
-open FitCycle.xcodeproj
-```
-
-### Build
-
-```sh
-xcodebuild build \
-  -project FitCycle.xcodeproj \
-  -scheme FitCycle \
-  -destination 'platform=iOS Simulator,name=iPhone 17'
-```
-
-### Test
-
-```sh
-xcodebuild test \
-  -project FitCycle.xcodeproj \
-  -scheme FitCycle \
-  -destination 'platform=iOS Simulator,name=iPhone 17'
-```
+<details>
+<summary><strong>Additional checks & screenshot fixtures</strong></summary>
 
 ## Quality Gates
 
@@ -244,29 +280,10 @@ An initial tab can be selected with:
 
 This fixture is compiled only in Debug builds and does not run unless the launch argument is present.
 
-## Privacy And Safety
+</details>
 
-- No backend.
-- No account system.
-- No ads.
-- No analytics pipeline.
-- No third-party SDKs.
-- HealthKit permission is optional.
-- Local notifications are scheduled on device.
-- Tip Jar purchases do not unlock additional functionality.
+## Feedback & license
 
-FitCycle is a personal tracking tool, not a medical device. Calorie burn, fasting guidance, nutrition values, weight trends, and HealthKit-derived summaries are estimates for self-management. Users should consult qualified professionals for medical, eating-disorder, pregnancy, chronic-disease, or high-risk weight-loss guidance.
+Report an issue with your device, OS version and reproduction steps in [GitHub Issues](https://github.com/Nathanielguo/FitCycle/issues). Use demo records and redact personal health data.
 
-## Repository Status
-
-Current repository state is pre-release product hardening. Suggested GitHub topics after publishing:
-
-```text
-ios swift swiftui swiftdata healthkit widgetkit nutrition local-first privacy-first fat-loss
-```
-
-## License
-
-Copyright (c) Nathaniel Guo. All rights reserved.
-
-No open-source license has been granted unless a separate `LICENSE` file is added.
+Distributed under the [MIT License](LICENSE).

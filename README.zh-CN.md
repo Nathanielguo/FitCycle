@@ -1,60 +1,43 @@
-# FitCycle
+<p align="center"><img src="FitCycle/Assets.xcassets/FitCycle.appiconset/1024.png" width="96" alt="FitCycle app icon"></p>
+
+<h1 align="center">FitCycle</h1>
+
+<p align="center"><strong>有目标，有节奏，记录每一天。</strong></p>
+<p align="center">周期目标、饮食与运动记录，融入 Apple 原生体验。</p>
 
 <p align="center">
-  <strong>基于周期目标的 iOS 减脂记录 App。Apple 原生技术栈，本地优先，隐私优先。</strong>
+  <img src="https://img.shields.io/badge/iOS-26.0%2B-202B3A?style=flat-square" alt="iOS: 26.0+">
+  <img src="https://img.shields.io/badge/UI-SwiftUI-087EA4?style=flat-square" alt="UI: SwiftUI">
+  <img src="https://img.shields.io/badge/IPA-unsigned-A66321?style=flat-square" alt="IPA: unsigned">
+  <img src="https://img.shields.io/badge/license-MIT-52616B?style=flat-square" alt="license: MIT">
 </p>
 
 <p align="center">
-  <a href="README.md">English</a>
-  ·
-  <a href="README.zh-CN.md"><strong>简体中文</strong></a>
+  <a href="#preview">界面与流程</a> · <a href="#features">功能</a> · <a href="#download">下载安装</a> · <a href="#development">开发</a> · <a href="#privacy">隐私</a> · <a href="https://github.com/Nathanielguo/FitCycle/issues">反馈问题</a>
 </p>
 
-<p align="center">
-  <img alt="iOS 26.0+" src="https://img.shields.io/badge/iOS-26.0%2B-111111?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-5-FA7343?style=for-the-badge&logo=swift&logoColor=white">
-  <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-native-0A84FF?style=for-the-badge&logo=swift&logoColor=white">
-  <img alt="SwiftData" src="https://img.shields.io/badge/SwiftData-local-5E5CE6?style=for-the-badge&logo=icloud&logoColor=white">
-  <img alt="HealthKit" src="https://img.shields.io/badge/HealthKit-optional-34C759?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="WidgetKit" src="https://img.shields.io/badge/WidgetKit-small%20%2B%20medium-007AFF?style=for-the-badge&logo=apple&logoColor=white">
-  <img alt="No third-party dependencies" src="https://img.shields.io/badge/dependencies-system%20only-111827?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey?style=for-the-badge">
-</p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-FitCycle 是一款隐私优先的 iOS 周期制减脂记录工具。它帮助用户设定固定周期目标，记录饮食、饮水、运动和体重，在可用时读取 HealthKit 数据，并通过今日仪表盘、趋势页、成就、提醒和桌面小组件理解每天是否在推进当前周期。
+FitCycle 把固定周期目标、每天的饮食饮水、运动和体重放在一起。可以通过 Apple「健康」减少手动输入，也可以完整使用手动记录。无需账号、广告或订阅。
 
-产品刻意不做账号、广告、订阅、服务器和远端数据收集。用户数据全部留在本地设备。
-
-## 目录
-
-- [页面截图](#页面截图)
-- [核心亮点](#核心亮点)
-- [功能矩阵](#功能矩阵)
-- [架构](#架构)
-- [技术栈](#技术栈)
-- [数据模型](#数据模型)
-- [HealthKit](#healthkit)
-- [桌面小组件](#桌面小组件)
-- [食物与运动库](#食物与运动库)
-- [构建与运行](#构建与运行)
-- [质量检查](#质量检查)
-- [截图数据夹具](#截图数据夹具)
-- [隐私与安全边界](#隐私与安全边界)
-- [仓库状态](#仓库状态)
-- [许可](#许可)
+<a id="preview"></a>
 
 ## 页面截图
 
 <p align="center">
-  <img src="docs/screenshots/fitcycle-today.png" width="220" alt="FitCycle 今日页面">
-  <img src="docs/screenshots/fitcycle-log.png" width="220" alt="FitCycle 记录页面">
-  <img src="docs/screenshots/fitcycle-trends.png" width="220" alt="FitCycle 趋势页面">
-  <img src="docs/screenshots/fitcycle-profile.png" width="220" alt="FitCycle 我的页面">
+  <img src="docs/screenshots/fitcycle-today.png" width="190" alt="FitCycle 今日页面">
+  <img src="docs/screenshots/fitcycle-log.png" width="190" alt="FitCycle 记录页面">
+  <img src="docs/screenshots/fitcycle-trends.png" width="190" alt="FitCycle 趋势页面">
+  <img src="docs/screenshots/fitcycle-profile.png" width="190" alt="FitCycle 我的页面">
 </p>
 
 <p align="center">
   <sub>今日仪表盘 · 每日记录 · 趋势看板 · 我的与成就</sub>
 </p>
+
+<p align="center"><sub>模拟器真实界面，使用演示数据；并非个人健康记录。</sub></p>
+
+<a id="features"></a>
 
 ## 核心亮点
 
@@ -81,6 +64,86 @@ FitCycle 是一款隐私优先的 iOS 周期制减脂记录工具。它帮助用
 | 通知 | 餐食、饮水、每日复盘、轻断食、放纵日、多日断食安全提醒 |
 | 小组件 | 小/中尺寸桌面小组件，展示今日状态、热量缺口、饮水、周期和体重趋势 |
 | 本地化 | String Catalog，简体中文和 English |
+
+<a id="download"></a>
+
+## 下载与安装
+
+**[下载 IPA](https://github.com/Nathanielguo/FitCycle/releases/download/ipa-20261201-v1.8-build1/FitCycle-1.8-build1-unsigned.ipa)** · [版本说明与校验文件](https://github.com/Nathanielguo/FitCycle/releases/tag/ipa-20261201-v1.8-build1) · [全部版本](https://github.com/Nathanielguo/FitCycle/releases)
+
+| 版本 | 最低系统 | 分发方式 |
+| --- | --- | --- |
+| 1.8 · Build 1 | iOS / iPadOS 26.0+ | 未签名预发布包 |
+
+1. 从同一 Release 下载 IPA 与 `SHA256SUMS.txt`，在下载目录执行 `shasum -a 256 -c SHA256SUMS.txt` 核对文件。
+2. 使用自己的有效证书和描述文件重新签名，再按签名工具的流程安装。
+3. 保留项目要求的能力；含小组件时，需要同时签名主 App 与扩展。
+
+IPA 无法直接安装。签名能力和有效期取决于自己的 Apple 开发团队；覆盖安装还需要与原应用兼容的签名身份，操作前请保留重要数据。
+
+2026-12-01 的安装包已通过 iPhoneOS Release 构建、包结构与下载 SHA-256 校验；本次未进行真机安装或完整硬件验收。
+
+Release 附带 `signing-entitlements.zip`，供签名时参考；HealthKit、App Groups 等能力还需描述文件支持。
+
+本包对应 Release 标明的 GitHub 提交，不含本地尚未上传的修改。主 App 与 `FitCycleWidget` 均需签名，并配置匹配的 HealthKit 和 App Groups 能力。
+
+<a id="privacy"></a>
+
+## 隐私与安全边界
+
+- 无服务器。
+- 无账号体系。
+- 无广告。
+- 无分析管线。
+- 无第三方 SDK。
+- HealthKit 授权可选。
+- 本地通知只在设备端调度。
+- Tip Jar 不解锁额外功能。
+
+FitCycle 是个人记录工具，不是医疗器械。热量消耗、轻断食提示、营养数值、体重趋势和 HealthKit 摘要都只是用于自我管理的估算。涉及医疗、进食障碍、孕期、慢性病或高风险减重时，应咨询合格专业人士。
+
+项目不运营后端服务。写入 Apple「健康」的数据与 StoreKit 购买还受 Apple 服务及设备、账户设置影响；卸载应用可能丢失本机记录。
+
+<a id="development"></a>
+
+## 构建与运行
+
+### 环境要求
+
+- 带 iOS 26 SDK 的 Xcode
+- iOS 26 模拟器或真机
+- Apple Developer 签名，并启用 HealthKit、App Groups 和 Widget extension capability
+
+### 使用 Xcode 打开
+
+```sh
+git clone https://github.com/Nathanielguo/FitCycle.git
+cd FitCycle
+open FitCycle.xcodeproj
+```
+
+### 构建
+
+```sh
+xcodebuild build \
+  -project FitCycle.xcodeproj \
+  -scheme FitCycle \
+  -destination 'generic/platform=iOS Simulator'
+```
+
+### 测试
+
+```sh
+xcodebuild test \
+  -project FitCycle.xcodeproj \
+  -scheme FitCycle \
+  -destination 'platform=iOS Simulator,id=SIMULATOR_UDID'
+```
+
+运行测试前，用 `xcrun simctl list devices available` 查询设备 ID 并替换 `SIMULATOR_UDID`。2026-12-01 的安装包验证没有重跑完整测试套件。
+
+<details>
+<summary><strong>架构、数据模型与内置资源</strong></summary>
 
 ## 架构
 
@@ -170,37 +233,10 @@ FitCycle 提供小尺寸和中尺寸 WidgetKit 小组件。小组件强调一眼
 
 营养数据用于稳定自我记录，属于实用估算，不是医学级营养数据库。
 
-## 构建与运行
+</details>
 
-### 环境要求
-
-- 带 iOS 26 SDK 的 Xcode
-- iOS 26 模拟器或真机
-- Apple Developer 签名，并启用 HealthKit、App Groups 和 Widget extension capability
-
-### 使用 Xcode 打开
-
-```sh
-open FitCycle.xcodeproj
-```
-
-### 构建
-
-```sh
-xcodebuild build \
-  -project FitCycle.xcodeproj \
-  -scheme FitCycle \
-  -destination 'platform=iOS Simulator,name=iPhone 17'
-```
-
-### 测试
-
-```sh
-xcodebuild test \
-  -project FitCycle.xcodeproj \
-  -scheme FitCycle \
-  -destination 'platform=iOS Simulator,name=iPhone 17'
-```
+<details>
+<summary><strong>补充检查与截图数据夹具</strong></summary>
 
 ## 质量检查
 
@@ -244,29 +280,10 @@ README 中的截图来自 iPhone 17 模拟器上真实运行的 App。Debug 构�
 
 该夹具只在 Debug 构建中编译，且只有提供启动参数时才会运行。
 
-## 隐私与安全边界
+</details>
 
-- 无服务器。
-- 无账号体系。
-- 无广告。
-- 无分析管线。
-- 无第三方 SDK。
-- HealthKit 授权可选。
-- 本地通知只在设备端调度。
-- Tip Jar 不解锁额外功能。
+## 反馈与许可
 
-FitCycle 是个人记录工具，不是医疗器械。热量消耗、轻断食提示、营养数值、体重趋势和 HealthKit 摘要都只是用于自我管理的估算。涉及医疗、进食障碍、孕期、慢性病或高风险减重时，应咨询合格专业人士。
+请在 [GitHub Issues](https://github.com/Nathanielguo/FitCycle/issues) 提供设备、系统版本与复现步骤。优先使用演示记录，遮蔽个人健康信息。
 
-## 仓库状态
-
-当前仓库处于发布前产品打磨阶段。发布到 GitHub 后建议设置以下 topics：
-
-```text
-ios swift swiftui swiftdata healthkit widgetkit nutrition local-first privacy-first fat-loss
-```
-
-## 许可
-
-Copyright (c) Nathaniel Guo. All rights reserved.
-
-除非后续单独加入 `LICENSE` 文件，否则本项目未授予开源许可证。
+本项目采用 [MIT License](LICENSE)。
